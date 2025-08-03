@@ -1,0 +1,88 @@
+/* General App Styling */
+.App {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 30px;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+}
+
+/* Headings */
+h1 {
+  color: #222;
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+}
+
+/* Section Wrappers */
+.list-item,
+.items,
+.owned-items {
+  margin-bottom: 40px;
+}
+
+/* Input Field Styling */
+.input-field {
+  margin: 8px;
+  padding: 12px;
+  font-size: 16px;
+  width: 280px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: border 0.3s ease;
+}
+
+.input-field:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Button Styling */
+.button {
+  margin-top: 12px;
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+/* Card Layout for Items */
+.item-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  text-align: left;
+  display: inline-block;
+  width: 380px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Content */
+.item-card p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Bold text */
+strong {
+  color: #333;
+}
